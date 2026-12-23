@@ -8,6 +8,14 @@ A JSON API in plain Node.js (no framework) that keeps its data in a Postgres dat
 
 **With the button above.** It deploys this repository into your own Dmaap account, **with a Postgres database**: Dmaap creates the database, connects it to the app, runs the migration and starts the API. Sign in (or sign up) with your e-mail address, check what will be created, and click *Deploy*.
 
+**From your AI coding tool.** Clone this repository, open the folder in Claude Code, Codex, Cursor or VS Code, and paste:
+
+```text
+Read https://app.dmaap.com/docs/deploy-with-ai.md and deploy this project on dmaap.com
+```
+
+It asks for your e-mail address and the code Dmaap mails you, and puts the app online without leaving the chat. Nothing to install.
+
 **As your own copy.** Click *Use this template* on GitHub, change it, and deploy your copy with the button (change the address after `repo=` in the link to your repository). Or deploy the folder:
 
 ```sh
@@ -16,12 +24,6 @@ dmaap login
 dmaap db create -p notes --kind postgres db
 dmaap db attach -p notes db -s api
 dmaap up -p notes -s api
-```
-
-**From your AI coding tool.** Open the folder in Claude Code, Codex, Cursor or VS Code and paste:
-
-```text
-Read https://app.dmaap.com/docs/deploy-with-ai.md and deploy this project on dmaap.com
 ```
 
 ## Try it
