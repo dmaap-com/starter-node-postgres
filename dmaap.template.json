@@ -1,0 +1,18 @@
+{
+  "name": "Node API with Postgres",
+  "description": "A JSON API in plain Node.js that keeps its data in a Postgres database, with a health check.",
+  "license": "MIT",
+  "website": "https://github.com/dmaap-com/starter-node-postgres",
+  "databases": [{ "name": "db", "kind": "postgres" }],
+  "services": [
+    {
+      "name": "api",
+      "repo": ".",
+      "healthcheckPath": "/health",
+      "preDeployCommand": "npm run migrate",
+      "variables": { "NODE_ENV": "production" },
+      "attach": [{ "database": "db" }]
+    }
+  ],
+  "notes": ["Try it: open /notes, or POST {\"text\": \"hello\"} to /notes."]
+}
